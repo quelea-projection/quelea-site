@@ -59,3 +59,36 @@ h2{font-size:clamp(2.15rem,3.4vw,3.3rem)}
 .translation .goog-te-gadget a{color:#d4e2dc}
 .translation select.goog-te-combo{display:block;width:100%;min-height:44px;margin:0 0 .5rem;padding:.65rem 2.2rem .65rem .8rem;border:1px solid #8ca5aa;border-radius:4px;background:#fff;color:#18354c;font:400 .9rem Arial,Helvetica,sans-serif;cursor:pointer}
 .translation select.goog-te-combo:focus-visible{outline:3px solid #e9b078;outline-offset:3px}
+
+@media (prefers-color-scheme: dark) {
+  :root{color-scheme:dark;--ink:#e2edf1;--muted:#b1c2c9;--line:#405762;--navy:#142f40}
+  body,.site-header{background:#172a34;color:var(--ink)}
+  .brand-dot{color:#e9ad78}
+  .button-dark{background:#d3e8ee;color:#173447}
+  .button-dark:hover{background:#fff}
+  .hero{background:#213e4c}
+  .hero h1 em,.intro h2 em,.section-heading h2 em,.details h2 em{color:#a5d5e8}
+  .hero-lede,.release,.hero-bottom,.eyebrow,.visual-label{color:#c2dce4}
+  .hero-bottom{border-color:#526f7b}
+  .hero-visual:before{background:#355969}
+  .app-window{border-color:#d3e1e3;box-shadow:12px 14px 0 #648b9b}
+  .window-bar{background:#f6f8f8}
+  .visual-note{background:#294956;color:#f0f6f6}
+  .visual-note small{color:#c1d2d6}
+  .note-icon,.feature-icon,.feature-card-large .feature-icon{color:#a5d5e8}
+  .intro-grid>div:last-child,.section-heading>p,.details-copy>p:not(.eyebrow),.detail-list span{color:var(--muted)}
+  .intro-text{color:var(--ink)}
+  .feature-section{background:#1d3540}
+  .feature-grid{border-color:#9cc7d6}
+  .feature-card,.feature-card-large{border-color:#48626d}
+  .feature-card-large{background:#294b59}
+  .feature-card p,.feature-card-large p{color:#c1d2d9}
+  .feature-card a{color:#b6e4f3}
+  .feature-tags span{border-color:#769ba8;color:#d2e5e9}
+  .details-image{background:#2b4855;box-shadow:-12px 12px 0 #ae7954}
+  .detail-list li{border-color:#48626d}
+  .closing{background:#102b3b}
+  .site-footer{background:#0b202c}
+  .translation select.goog-te-combo{color-scheme:light}
+  @media(max-width:680px){.details-image{box-shadow:-6px 6px 0 #ae7954}}
+}
