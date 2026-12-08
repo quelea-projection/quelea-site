@@ -1,0 +1,19 @@
+/* Theme the older template pages while retaining their existing layout. */
+:root { color-scheme: light dark; }
+
+@media (prefers-color-scheme: light) {
+  body, body #skel-layers-wrapper { background-color: #f6f8f8 !important; color: #263f4d !important; }
+  body a { color: #245e80; }
+  body #header:not(.alt), body .dropotron { background-color: #fff; color: #263f4d; }
+  body .wrapper.style2, body #banner, body #cta { color: #fff; }
+  body .wrapper.style2 a, body #banner a, body #cta a { color: inherit; }
+  body .wrapper.style4 { background-color: #fff; }
+}
+
+@media (prefers-color-scheme: dark) {
+  body, body #skel-layers-wrapper { background-color: #172a34 !important; color: #d4e1e5 !important; }
+  body a { color: #a7d6e8; }
+  body #header:not(.alt), body .dropotron { background-color: #213e4c; color: #e2edf1; }
+  body .wrapper.style4 { background-color: #294653; color: #e2edf1; }
+  body input, body select, body textarea { color: #e2edf1; background-color: #294653; }
+}
